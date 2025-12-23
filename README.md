@@ -3,7 +3,7 @@
 **WealthGPT** is an AI-powered personal financial advisor that generates instant, personalized investment blueprints. Built using Google's **Gemini AI** and **Gradio**, it provides asset allocation strategies, mathematical growth reasoning, and real-time financial advice.
 
 ## 🔗 Live Demo
-[Click here to try the App]((https://huggingface.co/spaces/swethareddychalla/WealthGPT-Advisor))
+[Click here to try the App](https://huggingface.co/spaces/swethareddychalla/WealthGPT-Advisor)
 
 ## 🚀 Key Features
 * **Instant Blueprint:** Generates a complete financial plan with asset allocation tables in under 5 seconds.
